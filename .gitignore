@@ -1,0 +1,41 @@
+# Ignore PHP session files
+/sessions/
+
+# Ignore XAMPP temporary and configuration files
+*.log
+*.tmp
+*.temp
+*.cache
+*.pid
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore PHPStorm / IDE files
+.idea/
+*.iml
+
+# Ignore Composer vendor directory if used
+/vendor/
+
+# Ignore uploads and generated content
+assets/uploads/
+
+# Ignore environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Ignore node_modules if front-end tooling is added
+node_modules/
+
+# Ignore build output and coverage
+dist/
+build/
+coverage/
+
+# Ignore swap files
+*~
+*.swp
+*.swo
